@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+*.local
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Databases & Vector Store
+*.db
+*.sqlite
+*.sqlite3
+backend/data/chroma/
+chroma_db/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,26 @@
+[
+  {
+    "case_id": "EVAL-001",
+    "scenario_type": "db_pool_exhaustion",
+    "service_name": "orders-api",
+    "expected_root_cause_keywords": ["database", "connection pool", "exhaustion"],
+    "expected_action": "simulate_refresh_connection_pool",
+    "expected_runbook_slugs": ["01_db_connection_pool_troubleshooting", "06_db_connection_timeout_procedures", "02_http_500_troubleshooting"]
+  },
+  {
+    "case_id": "EVAL-002",
+    "scenario_type": "api_latency",
+    "service_name": "checkout-gateway",
+    "expected_root_cause_keywords": ["api", "latency", "performance", "saturation", "queue"],
+    "expected_action": "simulate_scale_service",
+    "expected_runbook_slugs": ["04_api_latency_investigation"]
+  },
+  {
+    "case_id": "EVAL-003",
+    "scenario_type": "service_unavailable",
+    "service_name": "auth-service",
+    "expected_root_cause_keywords": ["service", "unavailable", "health", "503", "availability"],
+    "expected_action": "simulate_restart_service",
+    "expected_runbook_slugs": ["03_http_503_troubleshooting", "05_service_availability_recovery", "08_service_restart_guidelines"]
+  }
+]
